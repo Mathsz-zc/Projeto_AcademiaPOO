@@ -1,0 +1,142 @@
+[
+    {
+        "id": 0,
+        "nome": "Coqueteleira 600ml",
+        "descricao": "Coqueteleira plástica livre de BPA com mola misturadora e compartimento inferior para dose.",
+        "preco": 34.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 1,
+        "nome": "Luva de Musculação",
+        "descricao": "Par de luvas acolchoadas com munhequeira ajustável para proteção palmar nos treinos.",
+        "preco": 49.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 2,
+        "nome": "Strap de Treino",
+        "descricao": "Par de tiras de algodão reforçado com apoio em neoprene para maior firmeza na pegada.",
+        "preco": 39.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 3,
+        "nome": "Garrafa Térmica 750ml",
+        "descricao": "Garrafa esportiva em aço inox com parede dupla para manter a água gelada durante o treino.",
+        "preco": 69.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 4,
+        "nome": "Toalha de Treino Microfibra",
+        "descricao": "Toalha compacta de secagem rápida e alta absorção para uso nos aparelhos.",
+        "preco": 29.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 5,
+        "nome": "Corda de Pular Rolamentada",
+        "descricao": "Corda em cabo de aço revestido com pegadores ergonômicos e rolamento de alta velocidade.",
+        "preco": 44.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 6,
+        "nome": "Kit Mini Bands (3 Intensidades)",
+        "descricao": "Conjunto com 3 faixas elásticas circulares (leve, média e forte) para ativação muscular.",
+        "preco": 54.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 7,
+        "nome": "Munhequeira Elástica",
+        "descricao": "Par de faixas elásticas de alta compressão com fechamento em velcro para estabilidade do punho.",
+        "preco": 35,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 8,
+        "nome": "Mochila Sacola Esportiva",
+        "descricao": "Sacola leve e resistente com alças reforçadas para transportar itens de treino.",
+        "preco": 32,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 9,
+        "nome": "Cadeado com Segredo Numérico",
+        "descricao": "Cadeado metálico compacto de 3 dígitos ideal para armários de vestiário.",
+        "preco": 24.9,
+        "categoria": "lojinha"
+    },
+    {
+        "id": 10,
+        "nome": "Shake de Whey Protein 400ml",
+        "descricao": "Bebida proteica batida na hora com 25g de proteína (sabores chocolate, morango ou baunilha).",
+        "preco": 16,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 11,
+        "nome": "Açaí Proteico 300ml",
+        "descricao": "Creme de açaí zero açúcar batido com banana e uma dose de whey protein.",
+        "preco": 18.5,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 12,
+        "nome": "Salgado Maromba Assado",
+        "descricao": "Salgado integral assado de massa de batata-doce recheado com frango desfiado temperado.",
+        "preco": 9.5,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 13,
+        "nome": "Sanduíche Natural de Frango",
+        "descricao": "Pão integral com pasta de frango desfiado, ricota, cenoura ralada e alface americana.",
+        "preco": 12,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 14,
+        "nome": "Omelete Fit de 3 Ovos",
+        "descricao": "Omelete preparado na hora com 3 ovos inteiros, queijo branco, tomate e orégano.",
+        "preco": 14,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 15,
+        "nome": "Tapioca de Frango com Requeijão Light",
+        "descricao": "Goma de tapioca hidratada recheada com peito de frango desfiado e requeijão light.",
+        "preco": 13.5,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 16,
+        "nome": "Barra de Proteína",
+        "descricao": "Barra proteica recheada com 15g de proteína e baixo teor de açúcares.",
+        "preco": 11,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 17,
+        "nome": "Bebida Isotônica 500ml",
+        "descricao": "Bebida repositora de eletrólitos e sais minerais para hidratação pós-treino.",
+        "preco": 7.5,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 18,
+        "nome": "Água de Coco Natural 300ml",
+        "descricao": "Água de coco gelada rica em potássio para reposição hídrica.",
+        "preco": 6.5,
+        "categoria": "lanchonete"
+    },
+    {
+        "id": 19,
+        "nome": "Café Expresso Pré-Treino",
+        "descricao": "Dose de café expresso encorpado sem açúcar para energia antes do treino.",
+        "preco": 5,
+        "categoria": "lanchonete"
+    }
+]
