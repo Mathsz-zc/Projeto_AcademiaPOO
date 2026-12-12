@@ -129,7 +129,7 @@ O Javadoc completo está em [`docs/javadoc`](docs/javadoc/index.html). Para ver 
 
 **Mathsz-zc**
 GitHub: [@Mathsz-zc](https://github.com/Mathsz-zc)
-
+GitHub: [@Gquaranta-fq](https://github.com/Gquaranta-fq)
 ---
 
 📌 Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
